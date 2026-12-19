@@ -41,11 +41,6 @@ The **Decision Tree** had the best validation accuracy. All four models scored t
 | 7 | Predictive modelling | [07-spacex-predictive-analysis.ipynb](07-spacex-predictive-analysis.ipynb) | Standardises the data, splits it 80/20 and tunes 4 classifiers with GridSearchCV |
 
 
-<p align="center">
-  <img src="images/pie_chart_all.png" width="48%" alt="Successful launches by site">
-  <img src="images/highway_railway_city_distances.png" width="48%" alt="CCAFS SLC-40 proximities">
-</p>
-
 ## Limitations
 
 - The dataset is small: 90 launches, with only 18 in the test set, so test accuracy is noisy.
