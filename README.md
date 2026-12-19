@@ -1,6 +1,7 @@
 # SpaceX Falcon 9 First-Stage Landing Prediction
 
 Predicting whether a Falcon 9 first stage will land successfully, using public SpaceX launch data.
+📄 **[Final presentation (PDF)](presentation/Falcon9_Capstone_Final_Presentation.pdf)**
 
 ## The problem
 
