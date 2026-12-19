@@ -39,7 +39,6 @@ The **Decision Tree** had the best validation accuracy. All four models scored t
 | 6 | Dashboard | [06-spacex-dash-app.py](06-spacex-dash-app.py) | Plotly Dash app with success-by-site pie charts and a payload-vs-outcome scatter plot |
 | 7 | Predictive modelling | [07-spacex-predictive-analysis.ipynb](07-spacex-predictive-analysis.ipynb) | Standardises the data, splits it 80/20 and tunes 4 classifiers with GridSearchCV |
 
-> GitHub doesn't render the interactive Folium and Plotly outputs. Open the notebooks in [nbviewer](https://nbviewer.org/) or see the screenshots in [`images/`](images/).
 
 <p align="center">
   <img src="images/pie_chart_all.png" width="48%" alt="Successful launches by site">
@@ -80,5 +79,3 @@ python 06-spacex-dash-app.py    # dashboard at http://127.0.0.1:8050
 ```
 
 ---
-
-Made by **Mazen Hassan** · [GitHub](https://github.com/MazenHassanDev)
