@@ -2,8 +2,6 @@
 
 Predicting whether a Falcon 9 first stage will land successfully, using public SpaceX launch data.
 
-![Launch outcomes at KSC LC-39A](images/launch_markers.png)
-
 ## The problem
 
 SpaceX advertises Falcon 9 launches at about **$62M**, while other providers charge **$165M+**. Most of the saving comes from reusing the first stage. If we can predict whether the first stage will land, we can estimate the cost of a launch. That estimate helps a competitor bidding against SpaceX.
